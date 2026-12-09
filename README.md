@@ -1,8 +1,10 @@
 ### Hi, I'm Daud 👋
 
-I'm an aspiring ML Engineer/ Applied Scientist based out of Vancouver, BC in Canada. I spent four years as a Data Engineer building production NLP and LLM systems for Fortune 100 clients doing labour markets analytics at scale utilizing fine-tuned retrieval models, and Spark pipelines over hundreds of millions of job postings. 
+I'm an aspiring ML Engineer/ Applied Scientist based out of Vancouver, BC in Canada. I have worked as a Data Engineer building production NLP and LLM systems for Fortune 100 clients doing labour markets analytics at scale utilizing fine-tuned retrieval models, and Spark pipelines over hundreds of millions of job postings. 
 
-I'm now focused on applied ML: retrieval, LLM evaluation, and systems that people can trust.
+Currently, I'm a Bachelor's of Science in Cognitive Systems student at the University of British Columbia.
+
+I'm focused on applied ML: retrieval, LLM evaluation, and systems that people can trust.
 
 **Most of my work is private** (employer code, and Boreal Search, a product I'm building). What I can share publicly is here:
 
