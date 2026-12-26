@@ -1,18 +1,17 @@
 ### Hi, I'm Daud 👋
 
-I'm an aspiring ML Engineer/ Applied Scientist based out of Vancouver, BC in Canada. I have worked as a Data Engineer building production NLP and LLM systems for Fortune 100 clients doing labour markets analytics at scale.
+I build machine learning systems and test whether they really work.
 
-Currently, I'm a Bachelor's of Science in Cognitive Systems student at the University of British Columbia.
-
-I'm focused on applied ML: specifically in language-based systems.
-
-**Most of my work is private** (employer code, and Boreal Search, a product I'm building). What I can share publicly is here:
+I've spent nearly four years as a data engineer, building production ML for Fortune 100 clients. Now I'm studying Cognitive Systems at UBC in Vancouver and building my own projects. I like working on all of it: the data, the model, and the product people use.
 
 | Project | What it is |
 |---|---|
-| [Boreal Search: overview](https://github.com/daudcheema19/boreal-search-overview) | Design and results of a self-hosted search and answer engine for long legal PDFs: multimodal retrieval, a question planner, cited answers and a claim checker, all on one 16 GB GPU |
-| [Boreal × Cohere benchmark](https://github.com/daudcheema19/boreal-cohere-benchmark) | A stage-by-stage benchmark of Cohere's embedding and reranking models against a self-hosted retrieval stack |
+| [Boreal Search](https://github.com/daudcheema19/boreal-search-overview) | A search engine for Canadian law that cites the pages behind its answers and runs on one PC. The code is private; this is the design and the results. |
+| [Bikecast](https://github.com/daudcheema19/bikeshare-forecast) | Bike-share forecasts up to an hour ahead. Trained on 23.4 million trips in Chicago, with a [live map of Vancouver](https://daudcheema19.github.io/bikeshare-forecast/). |
+| [Dataset doctor](https://github.com/daudcheema19/dataset-doctor) | Finds leaked answers, copied rows and wrong labels in a dataset, and shows how much of a model's score is real. |
+| [Pocket Models](https://github.com/daudcheema19/small-models) | Small fine-tuned models against Claude Opus on one narrow job. The best one picks the winning headline 64.5% of the time, against 61.3% for Opus. |
+| [Connect Zero](https://github.com/daudcheema19/connect-four) | A Connect Four AI that learned only by playing itself, 320,000 times. On test positions, 98% of its moves match perfect play. |
 
-**What I work with:** Python, PyTorch, Hugging Face, Qdrant, FastAPI, PostgreSQL, Docker, Databricks, PySpark, Azure, AWS
+**What I work with:** Python, PyTorch, Hugging Face, scikit-learn, LightGBM, FastAPI, PostgreSQL, Qdrant, Docker, Databricks, PySpark, Azure, AWS
 
-📫 [LinkedIn](https://www.linkedin.com/in/dcheema19)
+I'm always open to cool ML Engineering and Applied Science opportunities. 📫 [LinkedIn](https://www.linkedin.com/in/dcheema19)
