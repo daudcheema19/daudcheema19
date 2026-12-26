@@ -7,10 +7,10 @@ I've spent nearly four years as a data engineer, building production ML for Fort
 | Project | What it is |
 |---|---|
 | [Boreal Search](https://github.com/daudcheema19/boreal-search-overview) | A search engine for Canadian law that cites the pages behind its answers and runs on one PC. The code is private; this is the design and the results. |
-| [Bikecast](https://github.com/daudcheema19/bikeshare-forecast) | Bike-share forecasts up to an hour ahead. Trained on 23.4 million trips in Chicago, with a [live map of Vancouver](https://daudcheema19.github.io/bikeshare-forecast/). |
-| [Dataset doctor](https://github.com/daudcheema19/dataset-doctor) | Finds leaked answers, copied rows and wrong labels in a dataset, and shows how much of a model's score is real. |
-| [Pocket Models](https://github.com/daudcheema19/small-models) | Small fine-tuned models against Claude Opus on one narrow job. The best one picks the winning headline 64.5% of the time, against 61.3% for Opus. |
 | [Connect Zero](https://github.com/daudcheema19/connect-four) | A Connect Four AI that learned only by playing itself, 320,000 times. On test positions, 98% of its moves match perfect play. |
+| [Bikecast](https://github.com/daudcheema19/bikeshare-forecast) | Bike-share forecasts up to an hour ahead. Trained on 23.4 million trips in Chicago, with a [live map of Vancouver](https://daudcheema19.github.io/bikeshare-forecast/). |
+| [Dataset Doctor](https://github.com/daudcheema19/dataset-doctor) | Finds leaked answers, copied rows and wrong labels in a dataset, and shows how much of a model's score is real. |
+| [Pocket Models](https://github.com/daudcheema19/small-models) | Small fine-tuned models against Claude Opus on one narrow job. The best one picks the winning headline 64.5% of the time, against 61.3% for Opus. |
 
 **What I work with:** Python, PyTorch, Hugging Face, scikit-learn, LightGBM, FastAPI, PostgreSQL, Qdrant, Docker, Databricks, PySpark, Azure, AWS
 
