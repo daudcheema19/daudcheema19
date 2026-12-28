@@ -6,7 +6,7 @@ I've spent nearly four years as a data engineer, building production ML for Fort
 
 | Project | What it is |
 |---|---|
-| [Boreal Search](https://github.com/daudcheema19/boreal-search-overview) | A search engine for Canadian law that cites the pages behind its answers and runs on one PC. The code is private; this is the design and the results. |
+| [Boreal Search](https://github.com/daudcheema19/boreal-search-overview) | A search engine for Canadian law that cites the pages behind its answers and runs on one PC. The code is private; this is the design and the results. [Visit Boreal](https://borealsearch.app/). |
 | [Connect Zero](https://github.com/daudcheema19/connect-four) | A Connect Four AI that learned only by playing itself, 320,000 times, with a [live demo](https://daudcheema.com/demos/connect-four/). On test positions, 98% of its moves match perfect play. |
 | [Probably Rain](https://github.com/daudcheema19/probably-rain) | Tells you whether to take an umbrella in Vancouver, with a [live demo](https://daudcheema.com/demos/probably-rain/). You carry one for nothing on 6.3% of outings, against 9.3% if you go by a 50% forecast, and get caught in the rain no more often. |
 | [Backseat Doodler](https://github.com/daudcheema19/backseat-doodler) | Guesses what you're drawing while you draw it, with a [live demo](https://daudcheema.com/demos/backseat-doodler/). It knows 345 things, and its first guess is right on 79.7% of finished drawings. |
