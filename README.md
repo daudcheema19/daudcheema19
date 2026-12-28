@@ -12,7 +12,7 @@ I've spent nearly four years as a data engineer, building production ML for Fort
 | [Backseat Doodler](https://github.com/daudcheema19/backseat-doodler) | Guesses what you're drawing while you draw it, with a [live demo](https://daudcheema.com/demos/backseat-doodler/). It knows 345 things, and its first guess is right on 79.7% of finished drawings. |
 | [Bikecast](https://github.com/daudcheema19/bikeshare-forecast) | Bike-share forecasts up to an hour ahead. Trained on 23.4 million trips in Chicago, with a [live map of Vancouver](https://daudcheema19.github.io/bikeshare-forecast/). |
 | [Dataset Doctor](https://github.com/daudcheema19/dataset-doctor) | Finds leaked answers, copied rows and wrong labels in a dataset, and shows how much of a model's score is real. Try the [live demo](https://daudcheema.com/demos/dataset-doctor/). |
-| [Pocket Models](https://github.com/daudcheema19/small-models) | Small fine-tuned models against Claude Opus on one narrow job, with a [live demo](https://daudcheema.com/demos/small-model/). The best one picks the winning headline 64.5% of the time, against 61.3% for Opus. |
+| [Pocket Models](https://github.com/daudcheema19/small-models) | Small fine-tuned models against Claude Opus on one narrow job, with a [live demo](https://daudcheema.com/demos/small-model/headline/). The best one picks the winning headline 64.5% of the time, against 61.3% for Opus. |
 
 **What I work with:** Python, PyTorch, Hugging Face, scikit-learn, LightGBM, FastAPI, PostgreSQL, Qdrant, Docker, Databricks, PySpark, Azure, AWS
 
